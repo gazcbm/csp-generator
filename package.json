@@ -1,0 +1,17 @@
+{
+  "name": "csp-scan",
+  "version": "1.0.0",
+  "description": "Scan websites and generate Content Security Policy headers",
+  "type": "module",
+  "bin": {
+    "csp-scan": "./bin/csp-scan.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "playwright": "^1.49.0"
+  }
+}
