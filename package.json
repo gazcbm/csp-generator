@@ -1,10 +1,10 @@
 {
-  "name": "csp-scan",
+  "name": "csp-gen",
   "version": "1.0.0",
   "description": "Scan websites and generate Content Security Policy headers",
   "type": "module",
   "bin": {
-    "csp-scan": "./bin/csp-scan.js"
+    "csp-gen": "./bin/csp-gen.js"
   },
   "engines": {
     "node": ">=18"

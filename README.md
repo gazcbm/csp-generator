@@ -1,4 +1,4 @@
-# csp-scan
+# csp-gen
 
 A CLI tool that loads a website with a real browser (Playwright), intercepts all network requests, and generates a Content Security Policy header — with inline script/style hashing, SRI recommendations, and security scoring.
 
@@ -12,7 +12,7 @@ npx playwright install chromium
 ## Usage
 
 ```bash
-node bin/csp-scan.js <url> [options]
+node bin/csp-gen.js <url> [options]
 ```
 
 ### Options
@@ -38,43 +38,43 @@ node bin/csp-scan.js <url> [options]
 Basic scan with terminal output:
 
 ```bash
-node bin/csp-scan.js https://example.com
+node bin/csp-gen.js https://example.com
 ```
 
 Generate all output formats:
 
 ```bash
-node bin/csp-scan.js https://example.com --output terminal,json,html,nginx,apache
+node bin/csp-gen.js https://example.com --output terminal,json,html,nginx,apache
 ```
 
 Crawl same-origin links two levels deep:
 
 ```bash
-node bin/csp-scan.js https://example.com --follow-links --depth 2
+node bin/csp-gen.js https://example.com --follow-links --depth 2
 ```
 
 Interact with page elements to discover lazy-loaded resources:
 
 ```bash
-node bin/csp-scan.js https://example.com --interact
+node bin/csp-gen.js https://example.com --interact
 ```
 
 Generate a report-only policy and save to a specific directory:
 
 ```bash
-node bin/csp-scan.js https://example.com --report-only --output json,html --out-dir ./reports
+node bin/csp-gen.js https://example.com --report-only --output json,html --out-dir ./reports
 ```
 
 Scan with SHA-384 inline hashing and SRI recommendations:
 
 ```bash
-node bin/csp-scan.js https://example.com --hash-algo sha384 --sri
+node bin/csp-gen.js https://example.com --hash-algo sha384 --sri
 ```
 
 Skip inline hashing:
 
 ```bash
-node bin/csp-scan.js https://example.com --no-inline-hashing
+node bin/csp-gen.js https://example.com --no-inline-hashing
 ```
 
 ## Output Formats

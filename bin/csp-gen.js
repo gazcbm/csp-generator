@@ -19,7 +19,7 @@ import { checkStability } from '../src/inline-stability.js';
 import { checkSri } from '../src/sri-checker.js';
 
 program
-  .name('csp-scan')
+  .name('csp-gen')
   .description('Scan a website and generate a Content Security Policy header')
   .argument('<url>', 'Target URL to scan')
   .option('--depth <n>', 'Crawl depth (levels of links to follow)', parseInt, 1)
